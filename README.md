@@ -7,7 +7,9 @@ Minimal native tools, zero bloat, zero hidden dependencies, verifiable builds.
 
 | Project | What it is | Footprint | Verification |
 | :--- | :--- | :--- | :--- |
-| [**otp**](https://github.com/acuens/otp) | Android TOTP 2FA authenticator in plain C — 0 Java, 0 Gradle, 0 third-party libs, 0 network permission | ~230 KB (3 ABIs) | [v1.0.0](https://github.com/acuens/otp/releases/tag/v1.0.0) · SLSA v1 |
+| [**otp**](https://github.com/acuens/otp) | Android TOTP 2FA authenticator in plain C — 0 Java, 0 Gradle, 0 third-party libs, 0 network permission | ~229 KB (3 ABIs) | [v1.0.0](https://github.com/acuens/otp/releases/tag/v1.0.0) · [Site](https://acuens.github.io/otp/) · SLSA v1 |
+| [**entropy**](https://github.com/acuens/entropy) | Offline password, BIP-39 mnemonic & key generator from one pure C99 core — 0 imports, 0 third-party libs, 0 network | 19 KB WASM + ~43–86 KB CLI | [v1.0.0](https://github.com/acuens/entropy/releases/tag/v1.0.0) · [App](https://acuens.github.io/entropy/) · SLSA v1 |
+| [**beam**](https://github.com/acuens/beam) | LAN computer ↔ phone file & text hub in pure C99 — QR pair, ChaCha20-Poly1305 E2EE via 10 KB WASM, no cloud or app | ~143–185 KB (Win/Linux/macOS) | [v1.0.0](https://github.com/acuens/beam/releases/tag/v1.0.0) · [Site](https://acuens.github.io/beam/) · SLSA v1 |
 
 #### Principles
 
