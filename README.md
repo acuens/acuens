@@ -3,7 +3,14 @@
 *Sharpening software to its bare essential.*  
 Minimal native tools, zero bloat, zero hidden dependencies, verifiable builds.
 
-#### Open-Source Artifacts (MIT)
+#### Live Browser Apps & Offline Labs ([acuens.app](https://acuens.app/))
+
+| App / Workbench | What runs locally in your browser (0 uploads · 0 servers) | Direct Links |
+| :--- | :--- | :--- |
+| [**Acuens VM**](https://acuens.app/vm/) | Real 64-bit RISC-V Linux, OpenWrt 25.12, Alpine 3.25, C99/Lua/JS/MicroPython & MIT xv6 in **115 KB** zero-dependency WASM with `< 1 ms` CoW rollback | [Catalog](https://acuens.app/vm/) · [OpenWrt 25.12 Lab](https://acuens.app/vm/openwrt/) · [OpenWrt Guide](https://acuens.app/vm/openwrt-playground/) · [C & Scripting](https://acuens.app/vm/compiler/) · [Alpine](https://acuens.app/vm/alpine/) · [MIT xv6](https://acuens.app/vm/xv6/) |
+| [**Acuens PDF**](https://acuens.app/pdf/) | Private offline PDF workbench — Privacy X-Ray, permanent PII redaction, forensics audit, contract compare, honest compression, Bates numbering & batch pipeline | [Open PDF Suite](https://acuens.app/pdf/) · [PII Redaction](https://acuens.app/pdf/redact-pii/) · [Forensics](https://acuens.app/pdf/forensics/) · [Security](https://acuens.app/pdf/security/) |
+
+#### Open-Source Artifacts (MIT & Corresponding Sources)
 
 | Project | What it is | Footprint | Verification |
 | :--- | :--- | :--- | :--- |
@@ -19,6 +26,7 @@ Minimal native tools, zero bloat, zero hidden dependencies, verifiable builds.
 | [**sh**](https://github.com/acuens/sh) | Pure-C99 forkless POSIX/Bash shell with ~70 built-in Unix tools (`find`, `grep`, `rg`, `jq`, `sed`, `awk`, `tar`, `unzip`, `zstd`), threaded pipelines & interactive UX | ~386–395 KB CLI (Linux/Win) | [v1.1.1](https://github.com/acuens/sh/releases/tag/v1.1.1) · [Site](https://acuens.dev/sh/) · SLSA v1 |
 | [**git**](https://github.com/acuens/git) | Pure-C99 standalone Git client & stateless C library — 29 commands, `--json` everywhere, post-quantum HTTPS TLS 1.3, no OpenSSL/libcurl/MSYS2 | ~406–415 KB CLI (~230–232 KB offline) | [v1.0.0](https://github.com/acuens/git/releases/tag/v1.0.0) · [Site](https://acuens.dev/git/) · SLSA v1 |
 | [**audio**](https://github.com/acuens/audio) | Pure-C99 zero-dependency real-time audio I/O (WASAPI + loopback, ALSA/PipeWire, CoreAudio), lock-free 0-malloc ring, bit-exact sinc resampler & RF64 WAV | ~65–70 KB CLI + 18 KB WASM | [v1.0.0](https://github.com/acuens/audio/releases/tag/v1.0.0) · [Site](https://acuens.dev/audio/) · SLSA v1 |
+| [**vm-sources**](https://github.com/acuens/vm-sources) | Self-hosted GPL-2.0 / MIT corresponding sources, minimal Linux 7.3.11 RV64 & BusyBox 1.38.0 configs, patches & deterministic recipes for `acuens.app/vm/` | Full source archive | [v1.6.1](https://github.com/acuens/vm-sources/releases/tag/v1.6.1) · [Live Lab](https://acuens.app/vm/openwrt/) |
 
 #### Core Engines (Private Source)
 
@@ -39,4 +47,4 @@ Minimal native tools, zero bloat, zero hidden dependencies, verifiable builds.
 
 ---
 
-Website: [acuens.dev](https://acuens.dev) · Models: [Hugging Face](https://huggingface.co/acuens) · Notes & build logs: [@rootdrift](https://x.com/rootdrift)
+Apps: [acuens.app](https://acuens.app/) · Engineering: [acuens.dev](https://acuens.dev/) · Models: [Hugging Face](https://huggingface.co/acuens) · Notes & build logs: [@rootdrift](https://x.com/rootdrift)
